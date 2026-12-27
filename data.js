@@ -580,9 +580,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-cover.jpg"
+   "img/print-cover.jpg?v=5a22aba6"
   ],
-  "file": "print/cover.png"
+  "file": "print/cover.png?v=5b35e9cb"
  },
  {
   "id": "print-notes",
@@ -597,9 +597,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-notes.jpg"
+   "img/print-notes.jpg?v=e999afba"
   ],
-  "file": "print/notes.png"
+  "file": "print/notes.png?v=1159adb0"
  },
  {
   "id": "print-visit",
@@ -614,9 +614,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-visit.jpg"
+   "img/print-visit.jpg?v=ec51b20f"
   ],
-  "file": "print/visit.png"
+  "file": "print/visit.png?v=b3352461"
  },
  {
   "id": "print-change",
@@ -631,9 +631,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-change.jpg"
+   "img/print-change.jpg?v=958d3645"
   ],
-  "file": "print/change.png"
+  "file": "print/change.png?v=6ed806b6"
  },
  {
   "id": "print-questions",
@@ -648,9 +648,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-questions.jpg"
+   "img/print-questions.jpg?v=a3ea1851"
   ],
-  "file": "print/questions.png"
+  "file": "print/questions.png?v=b9c7afff"
  },
  {
   "id": "print-background-light",
@@ -665,9 +665,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-background-light.jpg"
+   "img/print-background-light.jpg?v=bea0d3af"
   ],
-  "file": "print/background-light.png"
+  "file": "print/background-light.png?v=b71787e1"
  },
  {
   "id": "print-background-dark",
@@ -682,9 +682,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-background-dark.jpg"
+   "img/print-background-dark.jpg?v=d268f88d"
   ],
-  "file": "print/background-dark.png"
+  "file": "print/background-dark.png?v=e8f46746"
  },
  {
   "id": "print-post-evidence-dark",
@@ -699,9 +699,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-evidence-dark.jpg"
+   "img/print-post-evidence-dark.jpg?v=9153fec1"
   ],
-  "file": "print/post-evidence-dark.png"
+  "file": "print/post-evidence-dark.png?v=17fcdba4"
  },
  {
   "id": "print-post-rings-dark",
@@ -716,9 +716,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-rings-dark.jpg"
+   "img/print-post-rings-dark.jpg?v=33927b4f"
   ],
-  "file": "print/post-rings-dark.png"
+  "file": "print/post-rings-dark.png?v=6bab295d"
  },
  {
   "id": "print-post-network-dark",
@@ -733,9 +733,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-network-dark.jpg"
+   "img/print-post-network-dark.jpg?v=fbbc3f2f"
   ],
-  "file": "print/post-network-dark.png"
+  "file": "print/post-network-dark.png?v=a62031e1"
  },
  {
   "id": "print-post-path-dark",
@@ -750,9 +750,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-path-dark.jpg"
+   "img/print-post-path-dark.jpg?v=ee80efa0"
   ],
-  "file": "print/post-path-dark.png"
+  "file": "print/post-path-dark.png?v=d0acc621"
  },
  {
   "id": "print-post-contours-dark",
@@ -767,9 +767,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-contours-dark.jpg"
+   "img/print-post-contours-dark.jpg?v=875da249"
   ],
-  "file": "print/post-contours-dark.png"
+  "file": "print/post-contours-dark.png?v=e264f64d"
  },
  {
   "id": "print-post-columns-dark",
@@ -784,9 +784,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-columns-dark.jpg"
+   "img/print-post-columns-dark.jpg?v=2aa84b57"
   ],
-  "file": "print/post-columns-dark.png"
+  "file": "print/post-columns-dark.png?v=10ec6338"
  },
  {
   "id": "print-post-evidence-light",
@@ -801,9 +801,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-evidence-light.jpg"
+   "img/print-post-evidence-light.jpg?v=f19a13a3"
   ],
-  "file": "print/post-evidence-light.png"
+  "file": "print/post-evidence-light.png?v=22d778fe"
  },
  {
   "id": "print-post-rings-light",
@@ -818,9 +818,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-rings-light.jpg"
+   "img/print-post-rings-light.jpg?v=5a1adaab"
   ],
-  "file": "print/post-rings-light.png"
+  "file": "print/post-rings-light.png?v=815189c2"
  },
  {
   "id": "print-post-network-light",
@@ -835,9 +835,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-network-light.jpg"
+   "img/print-post-network-light.jpg?v=fd28a56c"
   ],
-  "file": "print/post-network-light.png"
+  "file": "print/post-network-light.png?v=72e83fae"
  },
  {
   "id": "print-post-path-light",
@@ -852,9 +852,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-path-light.jpg"
+   "img/print-post-path-light.jpg?v=29db42b2"
   ],
-  "file": "print/post-path-light.png"
+  "file": "print/post-path-light.png?v=58b7529c"
  },
  {
   "id": "print-post-contours-light",
@@ -869,9 +869,9 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-contours-light.jpg"
+   "img/print-post-contours-light.jpg?v=fd99a254"
   ],
-  "file": "print/post-contours-light.png"
+  "file": "print/post-contours-light.png?v=362f7abc"
  },
  {
   "id": "print-post-columns-light",
@@ -886,8 +886,8 @@ window.POSTS = [
   "date": "",
   "status": "",
   "img": [
-   "img/print-post-columns-light.jpg"
+   "img/print-post-columns-light.jpg?v=e2980c1e"
   ],
-  "file": "print/post-columns-light.png"
+  "file": "print/post-columns-light.png?v=c9763c58"
  }
 ];
