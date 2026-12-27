@@ -112,7 +112,7 @@
 
   function print() {
     platform = 'Print'; const set = all().filter(v => v.group === 'print'), part = (t, p, k) => `<section class="parthead"><h2>${t}</h2><p>${p}</p><div class="feed${k === 'Background' ? ' wide' : ''}">${set.filter(v => v.series === k).map(v => post(v, 'Print')).join('')}</div></section>`;
-    main.innerHTML = `<div class="shell"><section class="hero"><p class="eyebrow">Print</p><h1>Print <em>pieces</em></h1><p class="lede">Pages and backgrounds in the CoLab look, ready to download.</p></section>${part('Field notes', 'A cover, two note pages and two worksheets. A5, for field visits and workshops.', 'Page')}${part('Backgrounds', 'For slides, title cards and documents. 1920 x 1080, with space left for your words.', 'Background')}</div>`;
+    main.innerHTML = `<div class="shell"><section class="hero"><p class="eyebrow">Print</p><h1>Print <em>pieces</em></h1><p class="lede">Pages and backgrounds in the CoLab look, ready to download.</p></section>${part('Field notes', 'A cover, two note pages and two worksheets. A5, for field visits and workshops.', 'Page')}${part('Slide backgrounds', 'For slides, title cards and documents. 1920 x 1080, with space left for your words.', 'Background')}${part('Post backgrounds, dark', 'Square patterns for Instagram and LinkedIn, with room at the top left for your words.', 'Post dark')}${part('Post backgrounds, light', 'The same six patterns, for lighter posts and inside slides.', 'Post light')}</div>`;
     wire(main);
   }
 

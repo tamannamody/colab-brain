@@ -685,5 +685,209 @@ window.POSTS = [
    "img/print-background-dark.jpg"
   ],
   "file": "print/background-dark.png"
+ },
+ {
+  "id": "print-post-evidence-dark",
+  "no": "08",
+  "group": "print",
+  "series": "Post dark",
+  "title": "Evidence line.",
+  "caption": "Scattered facts become a direction.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-evidence-dark.jpg"
+  ],
+  "file": "print/post-evidence-dark.png"
+ },
+ {
+  "id": "print-post-rings-dark",
+  "no": "09",
+  "group": "print",
+  "series": "Post dark",
+  "title": "Growth rings.",
+  "caption": "Change that widens, year by year.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-rings-dark.jpg"
+  ],
+  "file": "print/post-rings-dark.png"
+ },
+ {
+  "id": "print-post-network-dark",
+  "no": "10",
+  "group": "print",
+  "series": "Post dark",
+  "title": "Ecosystem.",
+  "caption": "Partners, joined up.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-network-dark.jpg"
+  ],
+  "file": "print/post-network-dark.png"
+ },
+ {
+  "id": "print-post-path-dark",
+  "no": "11",
+  "group": "print",
+  "series": "Post dark",
+  "title": "Five stages.",
+  "caption": "Context, pilot, design, scale, share.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-path-dark.jpg"
+  ],
+  "file": "print/post-path-dark.png"
+ },
+ {
+  "id": "print-post-contours-dark",
+  "no": "12",
+  "group": "print",
+  "series": "Post dark",
+  "title": "On the ground.",
+  "caption": "Map lines, for field and context posts.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-contours-dark.jpg"
+  ],
+  "file": "print/post-contours-dark.png"
+ },
+ {
+  "id": "print-post-columns-dark",
+  "no": "13",
+  "group": "print",
+  "series": "Post dark",
+  "title": "Data columns.",
+  "caption": "For numbers and findings.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-columns-dark.jpg"
+  ],
+  "file": "print/post-columns-dark.png"
+ },
+ {
+  "id": "print-post-evidence-light",
+  "no": "14",
+  "group": "print",
+  "series": "Post light",
+  "title": "Evidence line.",
+  "caption": "Scattered facts become a direction.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-evidence-light.jpg"
+  ],
+  "file": "print/post-evidence-light.png"
+ },
+ {
+  "id": "print-post-rings-light",
+  "no": "15",
+  "group": "print",
+  "series": "Post light",
+  "title": "Growth rings.",
+  "caption": "Change that widens, year by year.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-rings-light.jpg"
+  ],
+  "file": "print/post-rings-light.png"
+ },
+ {
+  "id": "print-post-network-light",
+  "no": "16",
+  "group": "print",
+  "series": "Post light",
+  "title": "Ecosystem.",
+  "caption": "Partners, joined up.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-network-light.jpg"
+  ],
+  "file": "print/post-network-light.png"
+ },
+ {
+  "id": "print-post-path-light",
+  "no": "17",
+  "group": "print",
+  "series": "Post light",
+  "title": "Five stages.",
+  "caption": "Context, pilot, design, scale, share.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-path-light.jpg"
+  ],
+  "file": "print/post-path-light.png"
+ },
+ {
+  "id": "print-post-contours-light",
+  "no": "18",
+  "group": "print",
+  "series": "Post light",
+  "title": "On the ground.",
+  "caption": "Map lines, for field and context posts.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-contours-light.jpg"
+  ],
+  "file": "print/post-contours-light.png"
+ },
+ {
+  "id": "print-post-columns-light",
+  "no": "19",
+  "group": "print",
+  "series": "Post light",
+  "title": "Data columns.",
+  "caption": "For numbers and findings.",
+  "where": [
+   "Print"
+  ],
+  "date": "",
+  "status": "",
+  "img": [
+   "img/print-post-columns-light.jpg"
+  ],
+  "file": "print/post-columns-light.png"
  }
 ];
