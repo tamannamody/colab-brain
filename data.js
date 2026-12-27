@@ -891,3 +891,4 @@ window.POSTS = [
   "file": "print/post-columns-light.png?v=c9763c58"
  }
 ];
+window.FORM = {"url": "https://docs.google.com/forms/d/e/1FAIpQLScaW-d6gfi3Vz04N1DAsyia1J6WNVrWnLIlJylU3GUx0ZqNow/formResponse", "fields": {"id": "entry.353298602", "post": "entry.689721441", "name": "entry.265916100", "what": "entry.616212958", "details": "entry.819261697"}};
