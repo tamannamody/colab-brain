@@ -1,7 +1,7 @@
 // CoLab Brain. Posts come from data.js (made by ../build.py). Feedback is a list of small entries kept in
 // this browser. To go live, point load() and save() at a shared sheet; nothing else changes.
 (() => {
-  const POSTS = window.POSTS, main = document.getElementById('main'), KEY = 'colab-brain-feedback', WHO = 'colab-brain-who', mem = {};
+  const POSTS = window.POSTS, main = document.getElementById('main'), KEY = 'colab-brain-feedback', WHO = 'Akhil', mem = {};
   const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return mem[k] || null; } }, set(k, v) { mem[k] = v; try { localStorage.setItem(k, v); } catch (e) {} } };
   const load = () => { try { return JSON.parse(store.get(KEY)) || []; } catch (e) { return []; } };
   const save = list => store.set(KEY, JSON.stringify(list));
@@ -34,11 +34,23 @@
     catch (e) { const t = document.createElement('textarea'); t.value = text; document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); }
     toast(done);
   }
-  const whoEl = document.getElementById('who'); whoEl.value = store.get(WHO) || '';
-  whoEl.addEventListener('change', () => { store.set(WHO, whoEl.value); whoEl.parentNode.classList.remove('ask'); });
+  // Each piece of feedback also goes to the CoLab feedback form (window.FORM). Anything that fails to send waits here and is tried again.
+  const SAID = { approve: 'approved', reopen: 'took back approval', comment: 'commented', change: 'commented', caption: 'new caption', date: 'new date' };
+  let busy = false;
+  async function sendAll() {
+    if (!window.FORM || busy || (navigator.webdriver && !window.TEST_SEND)) return; busy = true;
+    try {
+      for (let e; (e = load().find(x => x.wait));) {
+        const p = find(e.id), f = FORM.fields, body = new URLSearchParams();
+        Object.entries({ id: e.id, post: p ? p.title : '', name: e.by, what: SAID[e.kind], details: e.text }).forEach(([k, v]) => body.append(f[k], v));
+        await fetch(FORM.url, { method: 'POST', mode: 'no-cors', body });
+        save(load().map(x => x.wait && x.at === e.at && x.id === e.id ? { ...x, wait: undefined } : x));
+      }
+    } catch (err) {} finally { busy = false; }
+  }
+  addEventListener('online', sendAll);
   function add(id, kind, text) {
-    if (!whoEl.value) { whoEl.parentNode.classList.add('ask'); whoEl.scrollIntoView({ block: 'center' }); whoEl.focus(); toast('Choose your name at the top first.'); return false; }
-    save([...load(), { id, kind, text: text || '', by: whoEl.value, at: new Date().toISOString() }]); return true;
+    save([...load(), { id, kind, text: text || '', by: WHO, at: new Date().toISOString(), wait: window.FORM ? 1 : undefined }]); sendAll(); return true;
   }
 
   const I = { heart: 'M12 20.5C5.5 15.8 3 12.6 3 9a4.6 4.6 0 0 1 9-1.4A4.6 4.6 0 0 1 21 9c0 3.6-2.5 6.8-9 11.5z', talk: 'M20.7 16.9A9.2 9.2 0 1 0 17 20.6l3.9.6z', send: 'M21.5 3 2.8 9.3l7.4 3.6zM21.5 3l-6.3 18.2-5-8.3z', save: 'M5.5 3h13v18L12 14.8 5.5 21z', copy: 'M9 9h11v11H9zM5.5 15H4V4h11v1.5', pen: 'M4 20l1-4L16 5l3 3L8 19z', tick: 'M4.5 12.5l5 5 10-11' };
@@ -184,5 +196,6 @@
     s.form = null; if (kind === 'comment') s.open = true; if (kind === 'caption') s.full = true;
     toast(kind === 'comment' ? 'Comment saved' : 'Saved'); redraw(id);
   });
-  render();
+  if (window.FORM) document.getElementById('where').textContent = 'Ticks and comments go to Tamanna.';
+  render(); sendAll();
 })();

@@ -26,8 +26,8 @@ button, select, textarea, input { font: inherit; color: inherit; } button { curs
 .brand { flex: none; } .brand img { height: 116px; width: auto; max-width: none; margin: -22px -36px -22px -42px; }
 .brand span { font: 700 .72rem/1.4 var(--font); letter-spacing: .2em; text-transform: uppercase; color: var(--soft); }
 .crumb { color: var(--soft); text-decoration: none; font-size: .95rem; } .crumb:hover { text-decoration: underline; } .home-on .crumb { display: none; }
-.who { font-size: .9rem; color: var(--soft); white-space: nowrap; } .who select { background: #fff; border: 1px solid #8fa5b7; border-radius: 99px; padding: 6px 10px; color: var(--navy); margin-left: 6px; }
-.who.ask select { outline: 3px solid var(--sun); outline-offset: 2px; }
+
+
 footer { border-top: 1px solid var(--rule); color: var(--soft); font-size: .88rem; padding: 20px 0; } footer .shell { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 24px; }
 
 /* home */
@@ -106,7 +106,7 @@ table { width: 100%; border-collapse: collapse; margin-top: 14px; } td { border-
 @media (prefers-reduced-motion: no-preference) { .track { scroll-behavior: smooth; } }
 @media (max-width: 860px) { .feed { grid-template-columns: 1fr 1fr; } .menu { grid-template-columns: 1fr 1fr; } .cards { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 600px) {
-  .feed { grid-template-columns: minmax(0, 1fr); } .brand img { height: 92px; margin: -14px -28px -14px -33px; } .crumb { font-size: .88rem; } .who { font-size: 0; } .who select { font-size: .9rem; margin: 0; } .top .shell { gap: 12px; } .brand span { display: none; } .now { grid-template-columns: 1fr; } .menu { gap: 10px; } .door { padding: 15px; min-height: 165px; } .door h3 { font-size: 1.15rem; }
+  .feed { grid-template-columns: minmax(0, 1fr); } .brand img { height: 92px; margin: -14px -28px -14px -33px; } .crumb { font-size: .88rem; } .top .shell { gap: 12px; } .brand span { display: none; } .now { grid-template-columns: 1fr; } .menu { gap: 10px; } .door { padding: 15px; min-height: 165px; } .door h3 { font-size: 1.15rem; }
   .cards.two { grid-template-columns: 1fr; } .sw { grid-template-columns: 1fr 1fr; }
   .cal { display: block; } .cal > div { display: none; } .cal > .has { display: block; border-right: 0; min-height: 0; } .cal a { overflow: hidden; font-size: 15px; } .cal a img, .cal a .ph { float: left; width: 72px; height: 72px; margin: 0 12px 0 0; }
 }
